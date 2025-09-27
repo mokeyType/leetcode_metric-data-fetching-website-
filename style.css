@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    padding: 1rem;
+    height: 100vh;
+    width: 100vw;
+    
+}
+
+.container{
+    width: 80%;
+    height: 100%;
+    background-color: rgb(214, 211, 211);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    padding: 2rem;
+    gap: 2rem;
+    box-shadow: 0px 8px 6px rgba(0,0,0,0.6);
+}
+
+.user-search{
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+}
+#username-input{
+    width: 80%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+#search-btn{
+    padding: 0.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(245, 188, 84);
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+#search-btn:hover{
+    background-color: rgb(184, 120, 3);
+}
+.profile{
+    width: 80%;
+    display: flex;
+    gap: 1rem;
+}
+#profile-img{
+    width: 110px;
+    height: 110px;
+    background: rgb(178, 207, 118);
+    box-shadow: 0px 8px 6px rgba(0,0,0,0.6);
+    border-radius: 100%;
+
+}
+.profile-info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+#username{
+    text-shadow: 3px 3px 3px rgb(126, 117, 117);
+}
+.stats-container{
+    display: none;
+    margin-top: 3rem;
+    justify-content: space-around;
+    width: 80%;
+    height: 27%; 
+}
+
+.circle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    border: 4px solid green;
+    background: conic-gradient(from 0deg,#81c784 0%, #4caf50 0%);
+    transition: all 0.3s ease-in-out;
+}
+.circle:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+@media  screen and (max-width: 1000px) {
+    .stats-container{
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        height: 100%;
+        gap: 1rem;
+    }
+    .circle{
+      height: 100%;
+      width: 30%;
+
+    }
+    .profile{
+        justify-content: center;
+    }
+    
+}
+@media screen  and (max-width: 600px) {
+   .profile{
+    flex-direction: column;
+   }
+   .stats-container{
+    margin-top: 0rem;
+    align-items: start;
+   }
+   .V{
+    position: absolute;
+    left: 55%;
+    color: black;
+   }
+   
+}
+
